@@ -1,14 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Página principal</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    <h1>Sistema de Gestión de Stock</h1>
-    <p>
-        <a href="gestion.html"> gestionar inventario</a>  <a href="ventas.html"> gestionar ventas</a>
-    </p>
+    <header id="parte-superior">
+        <div class="texto-bienvenida">
+            Bienvenido al sistema de La Esquina. Aquí usted podrá realizar diversas tareas relacionadas con la administración de los elementos que tenemos en el depósito de nuestro comercio multirubro que vende cosas de librería y regalería.
+        </div>
+        <nav class="links">
+            <a href="gestion.html">Cosas de la tienda</a> | 
+            <a href="ventas.html">Ventas</a>
+        </nav>
+    </header>
+
+    <div id="cuerpo">
+        <h3>LISTADO GENERAL</h3>
+        <hr>
+        <p>Haga clic en los elementos para ver más información sobre cada uno de los ítems disponibles actualmente en nuestro stock.</p>
+        <!-- Tabla con los datos organizados -->
+        <table border="1" style="background-color: rgb(0, 0, 0);">
+            <tr align="center">
+                <th width="60" style="background-color: lightblue;">Item</th>
+                <th width="60" style="background-color: lightblue;">Precio</th>
+                <th width="60" style="background-color: lightblue;">Stock</th>
+            </tr>
+            <tr align="center">
+                <td>CocaCola</td>
+                <td>$2500</td>
+                <td>8</td>
+            </tr>
+            <tr align="center">
+                <td style="background-color: aliceblue;">PBT</td>
+                <td style="background-color: aliceblue;">$1400</td>
+                <td style="background-color: aliceblue;">13</td>
+            </tr>
+        </table>
+    </div>
+    <div >
+        <img src="imagen-quiosco.png" alt="imagen de un quiosco">
+    </div>
 </body>
 </html>
