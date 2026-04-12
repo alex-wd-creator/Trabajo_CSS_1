@@ -4,8 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    
+    <div>
+        <h1>Gestión de Productos</h1>
+        <p>Bienvenido a la sección de gestión de productos.</p>
+    </div>
+    <a href="index.html">Volver</a> | 
+    <a href="ventas.html">Ventas</a>
+    <h3>AGREGAR ELEMENTOS AL DEPÓSITO</h3>
+    <p>Utilice el siguiente formulario para agregar nuevos productos al depósito de la tienda. Complete los campos con la información correspondiente y haga clic en "Agregar Producto" para incluirlo en el inventario.</p>
+    <form action="">
+        <label for="nombre">Nombre del Producto:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="precio">Precio:</label><br>
+        <input type="number" id="precio" name="precio" required><br><br>
+
+        <label for="stock">Cantidad en Stock:</label><br>
+        <input type="number" id="stock" name="stock" required><br><br>
+
+        <input type="submit" value="Agregar Producto">
+    </form>
+
 </body>
 </html>
